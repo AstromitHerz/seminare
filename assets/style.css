@@ -271,6 +271,6 @@ h1,h2,h3,.lead,.statement{text-wrap:balance}
 .ta-themen summary::marker,.faq summary::marker{color:var(--gold)}
 
 /* Bildstreifen als optische Auflockerung: beiger Teil und Sternkreis links sind abgeschnitten */
-.streifen{width:100%;height:clamp(110px,18vw,240px);overflow:hidden;background:#f1ede6}
-.streifen img{display:block;width:121.5%;max-width:none;height:auto;margin-left:-21.5%;margin-top:-25.3%}
+.streifen{width:100%;height:min(32vw,420px);overflow:hidden;background:#f1ede6}
+.streifen img{display:block;width:121.5%;max-width:none;height:auto;margin-left:-21.5%;margin-top:-29.7%}
 .streifen.str-2 img{margin-top:-29.9%}
