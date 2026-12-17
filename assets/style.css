@@ -1,0 +1,276 @@
+:root{
+  --navy:#0b134b;
+  --gold:#bc7404;
+  --gold-soft:#e0a83a;
+  --white:#fdfcf9;
+  --cream:#f5ecda;
+  --sand:#ece0c6;
+  --maxw:1100px;
+  --fs-small:18px;
+  --fs-body:20px;
+  --fs-lead:24px;
+  --fs-h3:24px;
+  --fs-h2:clamp(26px,3.4vw,36px);
+  --fs-h1:clamp(32px,4.6vw,48px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:"Glacial Indifference",-apple-system,Segoe UI,sans-serif;color:var(--navy);background:var(--white);font-size:var(--fs-body);line-height:1.4;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:700;line-height:1.4;text-wrap:balance}
+h1{font-size:var(--fs-h1);line-height:1.2}
+h2{font-size:var(--fs-h2);line-height:1.2}
+h3{font-size:var(--fs-h3);line-height:1.3}
+p{max-width:64ch;text-wrap:pretty}
+a{color:inherit}
+section{padding:clamp(64px,9vw,112px) 0}
+.bg-cream{background:var(--cream)}
+.eyebrow{font-size:var(--fs-small);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:16px}
+.lead{font-size:var(--fs-lead)}
+.meta{font-size:var(--fs-small);opacity:.75}
+
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;letter-spacing:.04em;text-decoration:none;padding:14px 28px;border-radius:40px;font-size:18px;transition:transform .15s ease,box-shadow .2s ease;box-shadow:0 8px 24px rgba(11,19,75,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(11,19,75,.35)}
+.btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(253,252,249,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,19,75,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.brand img{height:56px;width:auto;display:block;mix-blend-mode:multiply}
+.hero .eyebrow{padding-left:.28em;margin-left:auto;margin-right:auto}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:16px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.nav a{text-decoration:none}
+.nav a:hover,.nav a[aria-current]{color:var(--gold)}
+.nav-toggle{display:none;background:none;border:0;font:inherit;font-size:16px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--navy);cursor:pointer}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav ul{display:none;position:absolute;top:80px;left:0;right:0;flex-direction:column;gap:0;background:var(--white);padding:8px 24px 20px;border-bottom:1px solid rgba(11,19,75,.1)}
+  .nav ul.open{display:flex}
+  .nav li a{display:block;padding:12px 0}
+}
+
+/* Hero */
+
+/* Termine */
+.termine{display:flex;flex-direction:column;gap:20px;margin-top:40px}
+.termin{display:grid;grid-template-columns:96px 1fr auto;gap:28px;align-items:center;background:#fff;border-radius:20px;padding:28px 32px;box-shadow:0 12px 30px rgba(11,19,75,.08)}
+.termin-date{text-align:center;color:var(--gold);line-height:1.1}
+.termin-date .day{display:block;font-size:44px;font-weight:700}
+.termin-date .month{display:block;font-size:var(--fs-small);letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.termin h3{margin-bottom:6px}
+.termin .thema{font-weight:400}
+.termin .meta{margin-bottom:10px}
+.badge{display:inline-block;font-size:var(--fs-small);letter-spacing:.06em;font-weight:700;padding:4px 12px;border-radius:20px;vertical-align:middle}
+.badge-few{background:var(--gold-soft);color:var(--navy)}
+.badge-out{background:var(--sand);color:var(--navy)}
+.leer{margin-top:32px;font-size:var(--fs-lead)}
+@media(max-width:760px){
+  .termin{grid-template-columns:1fr;gap:12px;padding:24px}
+  .termin-date{text-align:left}
+  .termin-date .day{display:inline;font-size:40px;margin-right:8px}
+  .termin-date .month{display:inline}
+}
+
+/* Karten */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:40px}
+.card{background:#fff;border-radius:20px;padding:32px;box-shadow:0 12px 30px rgba(11,19,75,.08);display:flex;flex-direction:column;gap:12px}
+.card .card-sub{color:var(--gold);font-weight:700;font-size:var(--fs-small);letter-spacing:.08em;text-transform:uppercase}
+.card .btn{margin-top:auto;align-self:flex-start}
+.card .meta{margin-top:4px}
+
+/* Warteliste */
+.cta-block{text-align:center}
+.cta-block p{margin:0 auto 28px}
+.cta-block h2{margin-bottom:16px}
+
+/* Footer */
+footer{background:var(--navy);color:#fff;padding:48px 0;font-size:var(--fs-small)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+footer ul{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none}
+footer a{text-decoration:none;opacity:.85}
+footer a:hover{opacity:1;text-decoration:underline}
+
+/* Struktur-Bausteine */
+.narrow{max-width:760px}
+.bg-navy{background:var(--navy);color:#fff}
+.bg-navy .eyebrow{color:var(--gold-soft)}
+.bg-navy p{color:rgba(255,255,255,.9)}
+.bg-navy .lead{margin-top:16px}
+.statement{font-size:var(--fs-h3);font-weight:700;color:#fff!important;margin-top:32px;line-height:1.3}
+.hero .lead{max-width:36ch}
+.proof-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;list-style:none;margin-top:48px;font-size:var(--fs-small)}
+.proof-bar strong{display:block;font-size:var(--fs-h3);color:var(--gold)}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.steps{list-style:none;display:flex;flex-direction:column;gap:28px;margin-top:40px;max-width:760px}
+.steps li{display:flex;gap:24px;align-items:flex-start}
+.step-num{flex-shrink:0;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;font-size:var(--fs-h3);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps h3{margin-bottom:4px}
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.fit-card{background:#fff;border-radius:20px;padding:32px;box-shadow:0 12px 30px rgba(11,19,75,.08)}
+.fit-card h3{margin-bottom:16px}
+.fit-card ul{list-style:none}
+.fit-card li{padding:8px 0 8px 32px;position:relative}
+.fit-yes li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.fit-no li::before{content:"×";position:absolute;left:0;opacity:.5;font-weight:700}
+@media(max-width:760px){.fit-grid{grid-template-columns:1fr}}
+.quote-card{background:var(--cream);border-radius:20px;padding:32px;font-size:var(--fs-lead);line-height:1.4}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(32px,6vw,72px);align-items:center}
+.about-photo{aspect-ratio:4/5;border-radius:20px;background:var(--sand);display:flex;align-items:center;justify-content:center;font-size:var(--fs-small);opacity:.8}
+.about p{margin-bottom:16px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.faq details{background:#fff;border-radius:16px;padding:20px 28px;margin-top:12px;box-shadow:0 8px 20px rgba(11,19,75,.06)}
+.faq summary{font-weight:700;cursor:pointer;font-size:var(--fs-lead);line-height:1.3}
+.faq details p{margin-top:12px}
+.btn-light{background:#fff;color:var(--navy);box-shadow:none}
+.link-light{display:block;margin-top:20px;color:#fff;font-size:var(--fs-small)}
+
+.motto{text-align:center;padding:clamp(56px,8vw,96px) 0}
+.motto blockquote p{font-size:var(--fs-h3);line-height:1.3;font-weight:700;margin:0 auto 12px}
+.motto cite{font-style:normal;font-size:var(--fs-small);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+.motto-top{padding:clamp(40px,6vw,72px) 0}
+.card-quote{font-style:italic;color:var(--gold);font-weight:700}
+.quote-short{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.quote-short blockquote{border-left:3px solid var(--gold);padding:4px 0 4px 20px;font-size:var(--fs-body);line-height:1.4}
+
+/* Stimmen, Life Cycles, Zeilenumbrüche */
+.stimmen{column-count:2;column-gap:24px;margin-top:40px}
+@media(max-width:760px){.stimmen{column-count:1}}
+.stimme{break-inside:avoid;background:var(--cream);border-radius:20px;padding:28px 32px;margin-bottom:24px}
+.stimme[hidden]{display:none}
+.stimme h3{margin-bottom:12px}
+.stimme p{margin-bottom:12px;max-width:none}
+.stimme cite{display:block;font-style:normal;font-weight:700;color:var(--gold);margin-top:16px}
+.stimmen-more{display:block;margin:16px auto 0}
+.seminar-list{list-style:none;margin:28px 0 20px;display:flex;flex-direction:column;gap:16px}
+.seminar-list li{padding-left:20px;border-left:3px solid var(--gold)}
+.seminar-list strong{display:block}
+#life-cycles .btn{margin-top:8px}
+#life-cycles p{margin-bottom:16px}
+h1,h2,h3,.lead,.statement{text-wrap:balance}
+
+/* Hero: breites Headerfoto, Text darunter */
+/* Headerfoto: volle Breite, ganzes Bild (Hals und Schultern sichtbar) */
+.header-photo{width:100%;background:#faf8f5;overflow:hidden}
+.header-photo img{display:block;width:100%;height:auto;min-height:240px;object-fit:cover;object-position:50% 30%}
+.hero{text-align:center;padding:clamp(48px,7vw,88px) 0 clamp(56px,8vw,96px)}
+.hero h1{margin:0 auto 20px}
+.hero .lead{max-width:40ch;margin:0 auto 32px}
+.hero .proof-bar{justify-content:center}
+
+/* Terminkarten mit Vorschaubild links */
+.termin.has-img{grid-template-columns:260px 80px 1fr;align-items:start}
+.termin.has-img .termin-cta{grid-column:3}
+.termin.has-img .termin-date{padding-top:4px}
+.termin-img{width:260px;aspect-ratio:16/9;border-radius:12px;overflow:hidden}
+.termin-img img{width:100%;height:100%;object-fit:cover;display:block}
+.termin-img.sq{aspect-ratio:1/1}
+.termin-img.fr{aspect-ratio:auto}
+.termin-img.fr img{height:auto}
+@media(max-width:900px){
+  .termin.has-img{grid-template-columns:1fr}
+  .termin.has-img .termin-cta{grid-column:auto}
+  .termin.has-img .termin-date{padding-top:0}
+  .termin-img{width:100%;max-width:420px}
+}
+
+.termine .monat{font-size:var(--fs-h2);text-transform:uppercase;letter-spacing:.28em;color:var(--gold);margin:24px 0 0;line-height:1.2}
+.termine .monat:first-child{margin-top:0}
+
+/* Stimmen: Kernsatz auf der Karte, Bericht aufklappbar */
+.stimmen{column-count:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+.stimme{margin:0;padding:28px;display:flex;flex-direction:column;gap:12px}
+.stimme-kern{font-size:var(--fs-lead);font-weight:700;line-height:1.4;max-width:none}
+.stimme-name{color:var(--gold);font-weight:700;font-size:var(--fs-small);letter-spacing:.08em;text-transform:uppercase}
+.stimme details summary{cursor:pointer;font-size:var(--fs-small);text-decoration:underline;list-style:none}
+.stimme details summary::-webkit-details-marker{display:none}
+.stimme details[open] summary{margin-bottom:12px}
+.stimme-voll h4{font-size:var(--fs-body);margin-bottom:8px}
+.stimme-voll p{font-size:var(--fs-small);line-height:1.5;margin-bottom:10px}
+
+.termin .meta strong{opacity:1;color:var(--navy);font-size:18px}
+
+/* Terminkarten: ruhige Zeilenabstände */
+.termin-body{display:flex;flex-direction:column;gap:8px}
+.termin-body p,.termin-body h3{margin:0;max-width:none;line-height:1.4}
+.termin .meta{font-size:var(--fs-small);line-height:1.4}
+.termin .meta strong{font-size:inherit}
+#trainingsabend p{margin-top:16px}
+#trainingsabend .facts{font-weight:700;color:var(--gold)}
+.motto-top h2{max-width:22ch;margin:0 auto 24px}
+
+/* Terminkarten: jede Karte gleich aufgebaut (Bild, Datum, Text, Button; gleiche Abstände) */
+.termine{gap:24px}
+.termin{padding:28px 32px;align-items:start}
+.termin.has-img{grid-template-columns:260px 80px 1fr;column-gap:28px;row-gap:20px}
+.termin.has-img .termin-img{grid-row:1 / span 2}
+.termin.has-img .termin-date{grid-row:1;padding-top:0}
+.termin.has-img .termin-body{grid-row:1;grid-column:3}
+.termin.has-img .termin-cta{grid-row:2;grid-column:3;align-self:end}
+.termin-date .day{font-size:44px;line-height:1}
+.termin .meta,.termin-body p{font-size:var(--fs-small)}
+.termin-body{gap:12px}
+.termin-body h3{font-size:var(--fs-h3);line-height:1.3}
+.termin .badge{font-size:var(--fs-small)}
+@media(max-width:900px){
+  .termin.has-img{grid-template-columns:1fr}
+  .termin.has-img .termin-img,.termin.has-img .termin-date,.termin.has-img .termin-body,.termin.has-img .termin-cta{grid-row:auto;grid-column:auto}
+}
+.termin-img.ho{aspect-ratio:1080/1200}
+
+/* Zitat in Handschrift, mittig */
+.hand-zitat{text-align:center;padding:clamp(48px,7vw,80px) 0}
+.hand-zitat blockquote p{font-family:"Dancing Script","Segoe Script",cursive;font-size:clamp(28px,3vw,36px);line-height:1.35;font-weight:500;color:var(--navy);margin:0 auto 16px;max-width:34ch;text-wrap:balance}
+.hand-zitat cite{font-style:normal;font-size:var(--fs-small);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.termin .sub{font-size:var(--fs-lead);font-weight:700;color:var(--gold);line-height:1.3}
+
+/* Trainingsabend: Stimmen aus der Umfrage */
+.ta-stimmen{margin-top:32px;padding:24px 28px;background:var(--cream);border-radius:20px}
+.ta-stimmen-head{font-weight:700;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:var(--fs-small);margin:0 0 12px!important}
+.ta-stimmen ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.ta-stimmen li{font-weight:700;line-height:1.4}
+
+/* Header wie auf der aktuellen Website: Logo + Menü, darunter Claim und Book now */
+.site-header{position:static;background:var(--white);backdrop-filter:none}
+.nav{height:auto;padding-top:20px;padding-bottom:8px;justify-content:flex-start;gap:clamp(32px,6vw,96px)}
+.brand img{height:clamp(72px,9vw,120px)}
+.nav ul{gap:clamp(24px,4.5vw,72px);font-size:clamp(18px,2vw,28px);font-weight:400;letter-spacing:.04em}
+.nav-sub{display:flex;align-items:center;justify-content:center;gap:clamp(24px,4vw,64px);padding-bottom:24px;flex-wrap:wrap}
+.nav-claim{font-size:clamp(24px,2.6vw,32px);font-weight:700;color:var(--gold);max-width:none;margin:0}
+.nav-book{display:inline-flex;gap:12px;align-items:center;border:2px solid var(--gold);color:var(--gold);border-radius:40px;padding:14px 32px;text-decoration:none;font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+.nav-book:hover{background:var(--gold);color:#fff}
+@media(max-width:860px){
+  .nav{justify-content:space-between;padding-top:12px;padding-bottom:12px}
+  .brand img{height:56px}
+  .nav ul{top:84px;font-size:20px;font-weight:700}
+  .nav-sub{padding-bottom:16px}
+}
+.nav ul li a{white-space:nowrap}
+.brand img{height:clamp(96px,11vw,160px)}
+@media(max-width:860px){.brand img{height:64px}}
+@media(min-width:861px){
+  .nav{gap:clamp(24px,3vw,56px)}
+  .nav ul{gap:clamp(18px,2.6vw,44px);font-size:clamp(16px,1.7vw,24px)}
+}
+
+/* Telegram-Hinweis */
+.telegram{text-align:center;padding:clamp(48px,7vw,80px) 0}
+.telegram h2{margin:0 auto 16px}
+.telegram .lead{margin:0 auto 28px}
+.brand img{height:clamp(72px,7vw,104px)}
+.nav{padding-top:12px;padding-bottom:12px}
+@media(max-width:860px){.brand img{height:60px}}
+
+/* Bisherige Trainingsabend-Themen (aufklappbar) */
+.ta-themen{margin-top:24px;border-top:2px solid var(--sand);padding-top:16px}
+.ta-themen summary{font-weight:700;cursor:pointer;font-size:var(--fs-lead);line-height:1.3}
+.ta-themen ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.ta-themen li{padding-left:20px;position:relative;line-height:1.4}
+.ta-themen li::before{content:"";position:absolute;left:0;top:.65em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.ta-themen summary::marker,.faq summary::marker{color:var(--gold)}
+
+/* Bildstreifen als optische Auflockerung: beiger Teil und Sternkreis links sind abgeschnitten */
+.streifen{width:100%;height:clamp(110px,18vw,240px);overflow:hidden;background:#f1ede6}
+.streifen img{display:block;width:121.5%;max-width:none;height:auto;margin-left:-21.5%;margin-top:-25.3%}
+.streifen.str-2 img{margin-top:-29.9%}
